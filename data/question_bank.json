@@ -1,0 +1,1802 @@
+[
+  {
+    "id": 1,
+    "question": "Are you facing any issues related to late payment in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 2
+    }
+  },
+  {
+    "id": 2,
+    "question": "Are you facing any issues related to cannot receive in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 3
+    }
+  },
+  {
+    "id": 3,
+    "question": "Are you facing any issues related to device not found in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 4
+    }
+  },
+  {
+    "id": 4,
+    "question": "Are you facing any issues related to call drop in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 5
+    }
+  },
+  {
+    "id": 5,
+    "question": "Are you facing any issues related to spam issue in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 6
+    }
+  },
+  {
+    "id": 6,
+    "question": "Are you facing any issues related to spam issue in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 7
+    }
+  },
+  {
+    "id": 7,
+    "question": "Are you facing any issues related to no signal in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 8
+    }
+  },
+  {
+    "id": 8,
+    "question": "Are you facing any issues related to incoming blocked in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 9
+    }
+  },
+  {
+    "id": 9,
+    "question": "Are you facing any issues related to no signal in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 10
+    }
+  },
+  {
+    "id": 10,
+    "question": "Are you facing any issues related to incoming blocked in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 11
+    }
+  },
+  {
+    "id": 11,
+    "question": "Are you facing any issues related to incoming blocked in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 12
+    }
+  },
+  {
+    "id": 12,
+    "question": "Are you facing any issues related to cannot receive in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 13
+    }
+  },
+  {
+    "id": 13,
+    "question": "Are you facing any issues related to incoming blocked in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 14
+    }
+  },
+  {
+    "id": 14,
+    "question": "Are you facing any issues related to cannot receive in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 15
+    }
+  },
+  {
+    "id": 15,
+    "question": "Are you facing any issues related to wrong page in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 16
+    }
+  },
+  {
+    "id": 16,
+    "question": "Are you facing any issues related to refund issue in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 17
+    }
+  },
+  {
+    "id": 17,
+    "question": "Are you facing any issues related to not loading in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 18
+    }
+  },
+  {
+    "id": 18,
+    "question": "Are you facing any issues related to password reset in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 19
+    }
+  },
+  {
+    "id": 19,
+    "question": "Are you facing any issues related to no power in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 20
+    }
+  },
+  {
+    "id": 20,
+    "question": "Are you facing any issues related to LED blinking issue in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 21
+    }
+  },
+  {
+    "id": 21,
+    "question": "Are you facing any issues related to notification issue in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 22
+    }
+  },
+  {
+    "id": 22,
+    "question": "Are you facing any issues related to incoming blocked in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 23
+    }
+  },
+  {
+    "id": 23,
+    "question": "Are you facing any issues related to notification issue in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 24
+    }
+  },
+  {
+    "id": 24,
+    "question": "Are you facing any issues related to cannot receive in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 25
+    }
+  },
+  {
+    "id": 25,
+    "question": "Are you facing any issues related to late payment in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 26
+    }
+  },
+  {
+    "id": 26,
+    "question": "Are you facing any issues related to wrong page in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 27
+    }
+  },
+  {
+    "id": 27,
+    "question": "Are you facing any issues related to no internet in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 28
+    }
+  },
+  {
+    "id": 28,
+    "question": "Are you facing any issues related to late payment in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 29
+    }
+  },
+  {
+    "id": 29,
+    "question": "Are you facing any issues related to outgoing blocked in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 30
+    }
+  },
+  {
+    "id": 30,
+    "question": "Are you facing any issues related to no power in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 31
+    }
+  },
+  {
+    "id": 31,
+    "question": "Are you facing any issues related to no power in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 32
+    }
+  },
+  {
+    "id": 32,
+    "question": "Are you facing any issues related to 404 error in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 33
+    }
+  },
+  {
+    "id": 33,
+    "question": "Are you facing any issues related to SIM card issue in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 34
+    }
+  },
+  {
+    "id": 34,
+    "question": "Are you facing any issues related to weak signal in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 35
+    }
+  },
+  {
+    "id": 35,
+    "question": "Are you facing any issues related to weak signal in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 36
+    }
+  },
+  {
+    "id": 36,
+    "question": "Are you facing any issues related to password reset in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 37
+    }
+  },
+  {
+    "id": 37,
+    "question": "Are you facing any issues related to timeout in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 38
+    }
+  },
+  {
+    "id": 38,
+    "question": "Are you facing any issues related to late payment in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 39
+    }
+  },
+  {
+    "id": 39,
+    "question": "Are you facing any issues related to outgoing blocked in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 40
+    }
+  },
+  {
+    "id": 40,
+    "question": "Are you facing any issues related to weak signal in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 41
+    }
+  },
+  {
+    "id": 41,
+    "question": "Are you facing any issues related to spam issue in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 42
+    }
+  },
+  {
+    "id": 42,
+    "question": "Are you facing any issues related to no signal in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 43
+    }
+  },
+  {
+    "id": 43,
+    "question": "Are you facing any issues related to channel missing in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 44
+    }
+  },
+  {
+    "id": 44,
+    "question": "Are you facing any issues related to not loading in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 45
+    }
+  },
+  {
+    "id": 45,
+    "question": "Are you facing any issues related to SIM card issue in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 46
+    }
+  },
+  {
+    "id": 46,
+    "question": "Are you facing any issues related to guest network issue in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 47
+    }
+  },
+  {
+    "id": 47,
+    "question": "Are you facing any issues related to login issue in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 48
+    }
+  },
+  {
+    "id": 48,
+    "question": "Are you facing any issues related to login issue in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 49
+    }
+  },
+  {
+    "id": 49,
+    "question": "Are you facing any issues related to password reset in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 50
+    }
+  },
+  {
+    "id": 50,
+    "question": "Are you facing any issues related to login issue in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 51
+    }
+  },
+  {
+    "id": 51,
+    "question": "Are you facing any issues related to guest network issue in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 52
+    }
+  },
+  {
+    "id": 52,
+    "question": "Are you facing any issues related to cannot receive in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 53
+    }
+  },
+  {
+    "id": 53,
+    "question": "Are you facing any issues related to remote not working in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 54
+    }
+  },
+  {
+    "id": 54,
+    "question": "Are you facing any issues related to frequent disconnection in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 55
+    }
+  },
+  {
+    "id": 55,
+    "question": "Are you facing any issues related to incoming blocked in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 56
+    }
+  },
+  {
+    "id": 56,
+    "question": "Are you facing any issues related to static noise in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 57
+    }
+  },
+  {
+    "id": 57,
+    "question": "Are you facing any issues related to cannot receive in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 58
+    }
+  },
+  {
+    "id": 58,
+    "question": "Are you facing any issues related to not loading in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 59
+    }
+  },
+  {
+    "id": 59,
+    "question": "Are you facing any issues related to timeout in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 60
+    }
+  },
+  {
+    "id": 60,
+    "question": "Are you facing any issues related to outgoing blocked in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 61
+    }
+  },
+  {
+    "id": 61,
+    "question": "Are you facing any issues related to no signal in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 62
+    }
+  },
+  {
+    "id": 62,
+    "question": "Are you facing any issues related to no signal in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 63
+    }
+  },
+  {
+    "id": 63,
+    "question": "Are you facing any issues related to call drop in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 64
+    }
+  },
+  {
+    "id": 64,
+    "question": "Are you facing any issues related to upload issue in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 65
+    }
+  },
+  {
+    "id": 65,
+    "question": "Are you facing any issues related to weak signal in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 66
+    }
+  },
+  {
+    "id": 66,
+    "question": "Are you facing any issues related to wrong page in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 67
+    }
+  },
+  {
+    "id": 67,
+    "question": "Are you facing any issues related to cannot send in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 68
+    }
+  },
+  {
+    "id": 68,
+    "question": "Are you facing any issues related to password reset in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 69
+    }
+  },
+  {
+    "id": 69,
+    "question": "Are you facing any issues related to no signal in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 70
+    }
+  },
+  {
+    "id": 70,
+    "question": "Are you facing any issues related to cannot receive in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 71
+    }
+  },
+  {
+    "id": 71,
+    "question": "Are you facing any issues related to no internet in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 72
+    }
+  },
+  {
+    "id": 72,
+    "question": "Are you facing any issues related to cannot receive in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 73
+    }
+  },
+  {
+    "id": 73,
+    "question": "Are you facing any issues related to SIM card issue in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 74
+    }
+  },
+  {
+    "id": 74,
+    "question": "Are you facing any issues related to slow internet in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 75
+    }
+  },
+  {
+    "id": 75,
+    "question": "Are you facing any issues related to not loading in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 76
+    }
+  },
+  {
+    "id": 76,
+    "question": "Are you facing any issues related to not loading in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 77
+    }
+  },
+  {
+    "id": 77,
+    "question": "Are you facing any issues related to not loading in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 78
+    }
+  },
+  {
+    "id": 78,
+    "question": "Are you facing any issues related to no signal in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 79
+    }
+  },
+  {
+    "id": 79,
+    "question": "Are you facing any issues related to incoming blocked in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 80
+    }
+  },
+  {
+    "id": 80,
+    "question": "Are you facing any issues related to call drop in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 81
+    }
+  },
+  {
+    "id": 81,
+    "question": "Are you facing any issues related to LED blinking issue in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 82
+    }
+  },
+  {
+    "id": 82,
+    "question": "Are you facing any issues related to buffering in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 83
+    }
+  },
+  {
+    "id": 83,
+    "question": "Are you facing any issues related to late payment in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 84
+    }
+  },
+  {
+    "id": 84,
+    "question": "Are you facing any issues related to LED blinking issue in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 85
+    }
+  },
+  {
+    "id": 85,
+    "question": "Are you facing any issues related to no internet in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 86
+    }
+  },
+  {
+    "id": 86,
+    "question": "Are you facing any issues related to refund issue in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 87
+    }
+  },
+  {
+    "id": 87,
+    "question": "Are you facing any issues related to crashing in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 88
+    }
+  },
+  {
+    "id": 88,
+    "question": "Are you facing any issues related to upload issue in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 89
+    }
+  },
+  {
+    "id": 89,
+    "question": "Are you facing any issues related to timeout in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 90
+    }
+  },
+  {
+    "id": 90,
+    "question": "Are you facing any issues related to weak signal in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 91
+    }
+  },
+  {
+    "id": 91,
+    "question": "Are you facing any issues related to not loading in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 92
+    }
+  },
+  {
+    "id": 92,
+    "question": "Are you facing any issues related to data not working in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 93
+    }
+  },
+  {
+    "id": 93,
+    "question": "Are you facing any issues related to not loading in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 94
+    }
+  },
+  {
+    "id": 94,
+    "question": "Are you facing any issues related to no power in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 95
+    }
+  },
+  {
+    "id": 95,
+    "question": "Are you facing any issues related to download issue in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 96
+    }
+  },
+  {
+    "id": 96,
+    "question": "Are you facing any issues related to frequent disconnection in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 97
+    }
+  },
+  {
+    "id": 97,
+    "question": "Are you facing any issues related to no signal in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 98
+    }
+  },
+  {
+    "id": 98,
+    "question": "Are you facing any issues related to crashing in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 99
+    }
+  },
+  {
+    "id": 99,
+    "question": "Are you facing any issues related to download issue in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 100
+    }
+  },
+  {
+    "id": 100,
+    "question": "Are you facing any issues related to payment failed in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 101
+    }
+  },
+  {
+    "id": 101,
+    "question": "Are you facing any issues related to SIM card issue in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 102
+    }
+  },
+  {
+    "id": 102,
+    "question": "Are you facing any issues related to download issue in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 103
+    }
+  },
+  {
+    "id": 103,
+    "question": "Are you facing any issues related to extra charges in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 104
+    }
+  },
+  {
+    "id": 104,
+    "question": "Are you facing any issues related to notification issue in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 105
+    }
+  },
+  {
+    "id": 105,
+    "question": "Are you facing any issues related to wrong page in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 106
+    }
+  },
+  {
+    "id": 106,
+    "question": "Are you facing any issues related to extra charges in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 107
+    }
+  },
+  {
+    "id": 107,
+    "question": "Are you facing any issues related to static noise in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 108
+    }
+  },
+  {
+    "id": 108,
+    "question": "Are you facing any issues related to no power in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 109
+    }
+  },
+  {
+    "id": 109,
+    "question": "Are you facing any issues related to cannot send in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 110
+    }
+  },
+  {
+    "id": 110,
+    "question": "Are you facing any issues related to extra charges in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 111
+    }
+  },
+  {
+    "id": 111,
+    "question": "Are you facing any issues related to extra charges in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 112
+    }
+  },
+  {
+    "id": 112,
+    "question": "Are you facing any issues related to not loading in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 113
+    }
+  },
+  {
+    "id": 113,
+    "question": "Are you facing any issues related to no power in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 114
+    }
+  },
+  {
+    "id": 114,
+    "question": "Are you facing any issues related to static noise in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 115
+    }
+  },
+  {
+    "id": 115,
+    "question": "Are you facing any issues related to buffering in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 116
+    }
+  },
+  {
+    "id": 116,
+    "question": "Are you facing any issues related to slow internet in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 117
+    }
+  },
+  {
+    "id": 117,
+    "question": "Are you facing any issues related to incoming blocked in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 118
+    }
+  },
+  {
+    "id": 118,
+    "question": "Are you facing any issues related to channel missing in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 119
+    }
+  },
+  {
+    "id": 119,
+    "question": "Are you facing any issues related to remote not working in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 120
+    }
+  },
+  {
+    "id": 120,
+    "question": "Are you facing any issues related to password reset in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 121
+    }
+  },
+  {
+    "id": 121,
+    "question": "Are you facing any issues related to not connecting in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 122
+    }
+  },
+  {
+    "id": 122,
+    "question": "Are you facing any issues related to cannot send in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 123
+    }
+  },
+  {
+    "id": 123,
+    "question": "Are you facing any issues related to no internet in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 124
+    }
+  },
+  {
+    "id": 124,
+    "question": "Are you facing any issues related to slow internet in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 125
+    }
+  },
+  {
+    "id": 125,
+    "question": "Are you facing any issues related to device not found in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 126
+    }
+  },
+  {
+    "id": 126,
+    "question": "Are you facing any issues related to incoming blocked in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 127
+    }
+  },
+  {
+    "id": 127,
+    "question": "Are you facing any issues related to no signal in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 128
+    }
+  },
+  {
+    "id": 128,
+    "question": "Are you facing any issues related to password reset in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 129
+    }
+  },
+  {
+    "id": 129,
+    "question": "Are you facing any issues related to extra charges in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 130
+    }
+  },
+  {
+    "id": 130,
+    "question": "Are you facing any issues related to no dial tone in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 131
+    }
+  },
+  {
+    "id": 131,
+    "question": "Are you facing any issues related to cannot receive in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 132
+    }
+  },
+  {
+    "id": 132,
+    "question": "Are you facing any issues related to crashing in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 133
+    }
+  },
+  {
+    "id": 133,
+    "question": "Are you facing any issues related to no signal in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 134
+    }
+  },
+  {
+    "id": 134,
+    "question": "Are you facing any issues related to weak signal in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 135
+    }
+  },
+  {
+    "id": 135,
+    "question": "Are you facing any issues related to login issue in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 136
+    }
+  },
+  {
+    "id": 136,
+    "question": "Are you facing any issues related to no signal in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 137
+    }
+  },
+  {
+    "id": 137,
+    "question": "Are you facing any issues related to cannot send in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 138
+    }
+  },
+  {
+    "id": 138,
+    "question": "Are you facing any issues related to channel missing in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 139
+    }
+  },
+  {
+    "id": 139,
+    "question": "Are you facing any issues related to data not working in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 140
+    }
+  },
+  {
+    "id": 140,
+    "question": "Are you facing any issues related to data not working in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 141
+    }
+  },
+  {
+    "id": 141,
+    "question": "Are you facing any issues related to late payment in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 142
+    }
+  },
+  {
+    "id": 142,
+    "question": "Are you facing any issues related to not connecting in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 143
+    }
+  },
+  {
+    "id": 143,
+    "question": "Are you facing any issues related to call drop in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 144
+    }
+  },
+  {
+    "id": 144,
+    "question": "Are you facing any issues related to no signal in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 145
+    }
+  },
+  {
+    "id": 145,
+    "question": "Are you facing any issues related to wrong page in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 146
+    }
+  },
+  {
+    "id": 146,
+    "question": "Are you facing any issues related to password reset in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 147
+    }
+  },
+  {
+    "id": 147,
+    "question": "Are you facing any issues related to guest network issue in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 148
+    }
+  },
+  {
+    "id": 148,
+    "question": "Are you facing any issues related to wrong page in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 149
+    }
+  },
+  {
+    "id": 149,
+    "question": "Are you facing any issues related to no signal in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 150
+    }
+  },
+  {
+    "id": 150,
+    "question": "Are you facing any issues related to buffering in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 151
+    }
+  },
+  {
+    "id": 151,
+    "question": "Are you facing any issues related to weak signal in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 152
+    }
+  },
+  {
+    "id": 152,
+    "question": "Are you facing any issues related to call drop in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 153
+    }
+  },
+  {
+    "id": 153,
+    "question": "Are you facing any issues related to cannot receive in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 154
+    }
+  },
+  {
+    "id": 154,
+    "question": "Are you facing any issues related to subscription error in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 155
+    }
+  },
+  {
+    "id": 155,
+    "question": "Are you facing any issues related to static noise in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 156
+    }
+  },
+  {
+    "id": 156,
+    "question": "Are you facing any issues related to channel missing in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 157
+    }
+  },
+  {
+    "id": 157,
+    "question": "Are you facing any issues related to remote not working in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 158
+    }
+  },
+  {
+    "id": 158,
+    "question": "Are you facing any issues related to call drop in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 159
+    }
+  },
+  {
+    "id": 159,
+    "question": "Are you facing any issues related to device not found in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 160
+    }
+  },
+  {
+    "id": 160,
+    "question": "Are you facing any issues related to device not found in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 161
+    }
+  },
+  {
+    "id": 161,
+    "question": "Are you facing any issues related to frequent disconnection in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 162
+    }
+  },
+  {
+    "id": 162,
+    "question": "Are you facing any issues related to remote not working in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 163
+    }
+  },
+  {
+    "id": 163,
+    "question": "Are you facing any issues related to not loading in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 164
+    }
+  },
+  {
+    "id": 164,
+    "question": "Are you facing any issues related to not loading in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 165
+    }
+  },
+  {
+    "id": 165,
+    "question": "Are you facing any issues related to cannot send in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 166
+    }
+  },
+  {
+    "id": 166,
+    "question": "Are you facing any issues related to download issue in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 167
+    }
+  },
+  {
+    "id": 167,
+    "question": "Are you facing any issues related to buffering in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 168
+    }
+  },
+  {
+    "id": 168,
+    "question": "Are you facing any issues related to crashing in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 169
+    }
+  },
+  {
+    "id": 169,
+    "question": "Are you facing any issues related to cannot send in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 170
+    }
+  },
+  {
+    "id": 170,
+    "question": "Are you facing any issues related to channel missing in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 171
+    }
+  },
+  {
+    "id": 171,
+    "question": "Are you facing any issues related to late payment in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 172
+    }
+  },
+  {
+    "id": 172,
+    "question": "Are you facing any issues related to not loading in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 173
+    }
+  },
+  {
+    "id": 173,
+    "question": "Are you facing any issues related to not loading in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 174
+    }
+  },
+  {
+    "id": 174,
+    "question": "Are you facing any issues related to LED blinking issue in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 175
+    }
+  },
+  {
+    "id": 175,
+    "question": "Are you facing any issues related to remote not working in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 176
+    }
+  },
+  {
+    "id": 176,
+    "question": "Are you facing any issues related to no power in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 177
+    }
+  },
+  {
+    "id": 177,
+    "question": "Are you facing any issues related to payment failed in billing services?",
+    "category": "Billing",
+    "follow_up": {
+      "1": null,
+      "2": 178
+    }
+  },
+  {
+    "id": 178,
+    "question": "Are you facing any issues related to cannot send in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 179
+    }
+  },
+  {
+    "id": 179,
+    "question": "Are you facing any issues related to not loading in app services?",
+    "category": "App",
+    "follow_up": {
+      "1": null,
+      "2": 180
+    }
+  },
+  {
+    "id": 180,
+    "question": "Are you facing any issues related to buffering in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 181
+    }
+  },
+  {
+    "id": 181,
+    "question": "Are you facing any issues related to remote not working in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 182
+    }
+  },
+  {
+    "id": 182,
+    "question": "Are you facing any issues related to no internet in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 183
+    }
+  },
+  {
+    "id": 183,
+    "question": "Are you facing any issues related to cannot receive in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 184
+    }
+  },
+  {
+    "id": 184,
+    "question": "Are you facing any issues related to download issue in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 185
+    }
+  },
+  {
+    "id": 185,
+    "question": "Are you facing any issues related to guest network issue in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 186
+    }
+  },
+  {
+    "id": 186,
+    "question": "Are you facing any issues related to no signal in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 187
+    }
+  },
+  {
+    "id": 187,
+    "question": "Are you facing any issues related to frequent disconnection in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 188
+    }
+  },
+  {
+    "id": 188,
+    "question": "Are you facing any issues related to no signal in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 189
+    }
+  },
+  {
+    "id": 189,
+    "question": "Are you facing any issues related to not loading in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 190
+    }
+  },
+  {
+    "id": 190,
+    "question": "Are you facing any issues related to 404 error in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 191
+    }
+  },
+  {
+    "id": 191,
+    "question": "Are you facing any issues related to slow internet in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": 192
+    }
+  },
+  {
+    "id": 192,
+    "question": "Are you facing any issues related to incoming blocked in landline services?",
+    "category": "Landline",
+    "follow_up": {
+      "1": null,
+      "2": 193
+    }
+  },
+  {
+    "id": 193,
+    "question": "Are you facing any issues related to spam issue in email services?",
+    "category": "Email",
+    "follow_up": {
+      "1": null,
+      "2": 194
+    }
+  },
+  {
+    "id": 194,
+    "question": "Are you facing any issues related to not loading in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 195
+    }
+  },
+  {
+    "id": 195,
+    "question": "Are you facing any issues related to remote not working in tv services?",
+    "category": "TV",
+    "follow_up": {
+      "1": null,
+      "2": 196
+    }
+  },
+  {
+    "id": 196,
+    "question": "Are you facing any issues related to no internet in router services?",
+    "category": "Router",
+    "follow_up": {
+      "1": null,
+      "2": 197
+    }
+  },
+  {
+    "id": 197,
+    "question": "Are you facing any issues related to SIM card issue in mobile services?",
+    "category": "Mobile",
+    "follow_up": {
+      "1": null,
+      "2": 198
+    }
+  },
+  {
+    "id": 198,
+    "question": "Are you facing any issues related to not connecting in wifi services?",
+    "category": "WiFi",
+    "follow_up": {
+      "1": null,
+      "2": 199
+    }
+  },
+  {
+    "id": 199,
+    "question": "Are you facing any issues related to wrong page in website services?",
+    "category": "Website",
+    "follow_up": {
+      "1": null,
+      "2": 200
+    }
+  },
+  {
+    "id": 200,
+    "question": "Are you facing any issues related to download issue in speed services?",
+    "category": "Speed",
+    "follow_up": {
+      "1": null,
+      "2": null
+    }
+  }
+]
